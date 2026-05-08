@@ -1,0 +1,20 @@
+Company Name: TechBD Solutions
+Location: Dhaka, Bangladesh
+Founded: 2020
+
+Services:
+- AI Chatbot Development
+- Web Application Development
+- Data Analysis
+
+Refund Policy:
+Customers can request a refund within 7 days of purchase.
+After 7 days, no refund will be issued.
+
+Working Hours:
+Saturday to Thursday, 9 AM to 6 PM.
+Friday is closed.
+
+Contact:
+Email: support@techbd.com
+Phone: +880-1700-000000
